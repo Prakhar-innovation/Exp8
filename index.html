@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Items Showcase </title>
+
+  <!-- ===== CSS STYLE ===== -->
+  <style>
+    :root {
+      --bg-color: #f4f6fb;
+      --card-bg: #ffffff;
+      --text-color: #222;
+      --price-color: #2e8b57;
+      --btn-bg: #222;
+      --btn-text: #fff;
+    }
+
+    body.dark {
+      --bg-color: #121212;
+      --card-bg: #1f1f1f;
+      --text-color: #f1f1f1;
+      --price-color: #7CFC00;
+      --btn-bg: #f1f1f1;
+      --btn-text: #121212;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body {
+      background: var(--bg-color);
+      color: var(--text-color);
+      transition: all 0.3s ease;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    .toggle-btn {
+      padding: 10px 18px;
+      border: none;
+      background: var(--btn-bg);
+      color: var(--btn-text);
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      padding: 40px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 16px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .card img {
+      width: 100%;
+      max-height: 180px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      opacity: 0.85;
+      margin-bottom: 12px;
+    }
+
+    .price {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: var(--price-color);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>🎁 Product Showcase</h1>
+    <p>Mini creative web project with Light & Dark Mode</p>
+    <br />
+    <button class="toggle-btn" onclick="toggleTheme()">🌙 Toggle Dark / Light</button>
+  </header>
+
+  <!-- ===== PRODUCT CARDS ===== -->
+  <section class="container">
+    <!-- Hot Wheels -->
+    <div class="card">
+      <img src="https://www.funcorp.in/cdn/shop/files/JDM27_1920x.jpg?v=1748434701" alt="Hot Wheels Car">
+      <h3>Hot Wheels Car</h3>
+      <p>High-speed die-cast car with stylish design and durable build.</p>
+      <div class="price">₹199</div>
+    </div>
+
+    <!-- Trump Card -->
+    <div class="card">
+      <img src="https://singhvarieties.in/wp-content/uploads/2024/10/uno-card-game-1.webp" alt="UNO Card Game">
+      <h3>UNO Card Game</h3>
+      <p>Fun strategy card game for kids and family entertainment.</p>
+      <div class="price">₹149</div>
+    </div>
+
+    <!-- Action Figure -->
+    <div class="card">
+      <img src="https://shop.famsf.org/cdn/shop/files/72969_1_1200x.jpg?v=1754773663" alt="Action Figure">
+      <h3>Action Figure</h3>
+      <p>Superhero action figure with movable joints and cool design.</p>
+      <div class="price">₹499</div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    © 2025 Creative Web Project | Made with HTML, CSS & JavaScript
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('dark');
+    }
+  </script>
+</body>
+</html>
